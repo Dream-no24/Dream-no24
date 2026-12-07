@@ -5,9 +5,10 @@
 | Project | What | Link |
 |---|---|---|
 | **Prezl** | Speech-driven presentation teleprompter | [prezl.app](https://prezl.app) |
-| **portwright** | Claude Code skill porting Linux CLI & OSS to BlackBerry QNX 8.0 | [portwright](https://github.com/Dream-no24/portwright) |
-| **Skip Stones · Sorbe** | Automated Reddit product-research pipeline (with [@kyungjoo_dev](https://x.com/kyungjoo_dev)) | [skip-stones](https://github.com/Dream-no24/skip-stones) |
-| **skeleton-key-agent** | AI keyboard-only agent for any Windows app via UI Automation | [skeleton-key-agent](https://github.com/Dream-no24/skeleton-key-agent) |
-| **PlayerEnemyShipVariety** | Unity 3D enemy ship & naval AI combat system | [PlayerEnemyShipVariety](https://github.com/Dream-no24/PlayerEnemyShipVariety) |
-| **Traffic_AI** | YOLOv5 traffic density analysis & adaptive signal timing | [Traffic_AI](https://github.com/Dream-no24/Traffic_AI) |
-| **Isletrip** | Island travel planner (Korea Tourism OpenAPI award) | [island-trip-app](https://github.com/Dream-no24/island-trip-app) |
+| **portwright** | Automated Linux C/C++ library porting to QNX OS 8.0 with QEMU test verification | [portwright](https://github.com/Dream-no24/portwright) |
+| **Sorbe** | Jewelry taste-discovery web app with on-device preference engine | [sorbe.pages.dev](https://sorbe.pages.dev) |
+| **Skip Stones** | Daily stone-skipping web game for Reddit (Devvit Web) | [skip-stones](https://github.com/Dream-no24/skip-stones) |
+| **skeleton-key-agent** | Agentic website turning Medicaid/SNAP work-requirement notices into cited decisions, forms & reminders | [skeleton-key-agent](https://github.com/Dream-no24/skeleton-key-agent) |
+| **PlayerEnemyShipVariety** | Java arcade shooter prototype with custom enemy ship classes, wave spawning, and item systems | [PlayerEnemyShipVariety](https://github.com/Dream-no24/PlayerEnemyShipVariety) |
+| **Traffic_AI** | YOLOv5-based automated bounding-box labeling pipeline and training setup for Korean traffic datasets | [Traffic_AI](https://github.com/Dream-no24/Traffic_AI) |
+| **Isletrip** | Korean island travel app built with Flutter & Firebase (2024 KTO President's Award) | [island-trip-app](https://github.com/Dream-no24/island-trip-app) |
