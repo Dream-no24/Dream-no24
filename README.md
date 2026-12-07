@@ -1,4 +1,6 @@
-<p align="center"><a href="https://prezl.app"><img src="./header_ocean_v2.svg" width="100%" alt="Kyungjoo Kim"/></a><br><a href="mailto:kjkim0905@hanyang.ac.kr"><img src="./f_contact.svg" width="26.3%" alt="kjkim0905@hanyang.ac.kr"/></a><a href="https://prezl.app"><img src="./f_prezl.svg" width="9.3%" alt="prezl.app"/></a><a href="https://github.com/Dream-no24?tab=repositories"><img src="./f_scale.svg" width="63.9%" alt="QUIET to BUSY"/></a></p>
+<p align="center">
+  <a href="https://prezl.app"><img src="./header_full.svg" width="100%" alt="Kyungjoo Kim"/></a>
+</p>
 
 | Project | What | Link |
 |---|---|---|
