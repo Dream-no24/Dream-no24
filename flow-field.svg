@@ -88,7 +88,7 @@
 <path d="M 90 330 C 118 332, 138 308, 152 276 C 178 218, 202 162, 236 164 C 272 166, 276 218, 304 252 C 350 306, 405 338, 458 334 C 508 330, 535 280, 588 242 C 640 204, 678 172, 718 174 C 760 176, 795 224, 838 268 C 882 312, 916 334, 952 330 C 994 326, 1044 268, 1112 194" fill="none" stroke="#5195e0" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.48"/>
 
 <!-- Regatta Race Marks (Buoy Flags) placed cleanly inside each rounding turn! -->
-<g font-family="ui-monospace, Menlo, Consolas, monospace" paint-order="stroke" stroke="#05070e" stroke-width="4" stroke-linejoin="round">
+<g font-family="ui-monospace, Menlo, Consolas, monospace" paint-order="stroke" stroke="#05070e" stroke-width="6.5" stroke-linejoin="round">
   <!-- Mark 1: 2024 Isletrip -->
   <g transform="translate(120, 310)">
     
@@ -98,7 +98,7 @@
     <polygon points="0,-18 10,-14 0,-10" fill="#8fdcff"/>
     <text x="13" y="-11" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#8fdcff">M1</text>
     <text x="-8" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#f1f5f9">Isletrip</text>
-    <text x="-8" y="35" text-anchor="middle" font-size="8.8" fill="#94a3b8" stroke-width="3">2024 · KTO Award</text>
+    <text x="-8" y="35" text-anchor="middle" font-size="8.8" fill="#94a3b8" stroke-width="4.5">2024 · KTO Award</text>
   </g>
 
   <!-- Mark 2: 2024 Traffic_AI (yacht rounds ABOVE y=164, label sits cleanly inside/below y=222!) -->
@@ -110,7 +110,7 @@
     <polygon points="0,-18 10,-14 0,-10" fill="#8fdcff"/>
     <text x="13" y="-11" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#8fdcff">M2</text>
     <text x="0" y="21" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#f1f5f9">Traffic_AI</text>
-    <text x="0" y="34" text-anchor="middle" font-size="8.8" fill="#94a3b8" stroke-width="3">2024 · YOLOv5</text>
+    <text x="0" y="34" text-anchor="middle" font-size="8.8" fill="#94a3b8" stroke-width="4.5">2024 · YOLOv5</text>
   </g>
 
   <!-- Mark 3: 2025 Therapy Planet (yacht rounds BELOW y=334, label sits cleanly above y=274!) -->
@@ -122,7 +122,7 @@
     <polygon points="0,-18 10,-14 0,-10" fill="#68b9f2"/>
     <text x="13" y="-11" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#68b9f2">M3</text>
     <text x="0" y="-34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#f1f5f9">Therapy Planet</text>
-    <text x="0" y="-22" text-anchor="middle" font-size="8.8" fill="#94a3b8" stroke-width="3">2025 · 3D Brand</text>
+    <text x="0" y="-22" text-anchor="middle" font-size="8.8" fill="#94a3b8" stroke-width="4.5">2025 · 3D Brand</text>
   </g>
 
   <!-- Mark 4: 2026 portwright (yacht rounds ABOVE y=174, label sits cleanly inside/below y=230!) -->
@@ -134,7 +134,7 @@
     <polygon points="0,-18 10,-14 0,-10" fill="#68b9f2"/>
     <text x="13" y="-11" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#68b9f2">M4</text>
     <text x="0" y="21" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#ffffff">portwright</text>
-    <text x="0" y="34" text-anchor="middle" font-size="8.8" fill="#8fdcff" stroke-width="3">2026 · QNX 8.0</text>
+    <text x="0" y="34" text-anchor="middle" font-size="8.8" fill="#8fdcff" stroke-width="4.5">2026 · QNX 8.0</text>
   </g>
 
   <!-- Mark 5: 2026 Skip Stones · Sorbe (yacht rounds BELOW y=330, label sits cleanly above y=268!) -->
@@ -146,7 +146,7 @@
     <polygon points="0,-18 10,-14 0,-10" fill="#8fdcff"/>
     <text x="13" y="-11" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#8fdcff">M5</text>
     <text x="0" y="-34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#f1f5f9">Skip Stones · Sorbe</text>
-    <text x="0" y="-22" text-anchor="middle" font-size="8.8" fill="#94a3b8" stroke-width="3">2026 · Reddit &amp; AI</text>
+    <text x="0" y="-22" text-anchor="middle" font-size="8.8" fill="#94a3b8" stroke-width="4.5">2026 · Reddit &amp; AI</text>
   </g>
 
   <!-- Finish Buoy: NOW Prezl -->
@@ -159,7 +159,7 @@
       <line x1="0" y1="-5" x2="0" y2="-20" stroke="#f8fafc" stroke-width="1.4"/>
       <polygon points="0,-20 13,-15 0,-10" fill="#34d399"/>
     <text x="-8" y="-28" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#34d399">Prezl</text>
-    <text x="-8" y="-14" text-anchor="end" font-size="9" fill="#e2e8f0" stroke-width="3">FINISH · prezl.app</text>
+    <text x="-8" y="-14" text-anchor="end" font-size="9" fill="#e2e8f0" stroke-width="4.5">FINISH · prezl.app</text>
   </g>
 </g>
 
@@ -206,10 +206,10 @@
 <!-- Original #28 Footer + Meaning Scale -->
 <line x1="64" y1="384" x2="1136" y2="384" stroke="#1a2038"/>
 <text x="64" y="404" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#64748b" letter-spacing="2.2">REGATTA COURSE · 2024 CLOSE-HAULED → BEAM REACH → BROAD REACH</text>
-<g transform="translate(740, 404)">
+<g transform="translate(720, 404)">
   <text x="0" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#64748b" letter-spacing="2">QUIET</text>
   <rect x="46" y="-8" width="15" height="9" fill="#33538f"/><rect x="63" y="-8" width="15" height="9" fill="#4172bd"/><rect x="80" y="-8" width="15" height="9" fill="#5195e0"/><rect x="97" y="-8" width="15" height="9" fill="#68b9f2"/><rect x="114" y="-8" width="15" height="9" fill="#8fdcff"/>
-  <text x="182" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#64748b" letter-spacing="2">BUSY (COMMIT WIND)</text>
+  <text x="138" y="0" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#64748b" letter-spacing="2">BUSY · COMMIT WIND</text>
 </g>
 <text x="1136" y="404" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9.5" fill="#8fdcff" letter-spacing="2">PREZL.APP</text>
 </svg>
