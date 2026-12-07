@@ -1,15 +1,20 @@
-### Hi, I'm Kyungjoo Kim
+<p align="center">
+  <img src="./flow-field.svg" alt="Kyungjoo Kim - 520 Streamlines Flow Field" width="100%" />
+</p>
 
-AI builder and open-source developer based in Seoul, South Korea.  
-Building voice-synced web apps, automated C/C++ porting agents, and deterministic browser workflows.
+<p align="center">
+  <a href="https://prezl.app"><b>Prezl</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/kyungjoo_dev"><b>X (@kyungjoo_dev)</b></a> &nbsp;·&nbsp;
+  <a href="https://sorbe.pages.dev"><b>Sorbe</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@dream_no.24"><b>YouTube</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Dream-no24/portwright"><b>portwright</b></a>
+</p>
 
-[Prezl](https://prezl.app) &nbsp;·&nbsp; [X (@kyungjoo_dev)](https://x.com/kyungjoo_dev) &nbsp;·&nbsp; [Sorbe](https://sorbe.pages.dev) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@dream_no.24)
-
-**Currently shipping**
-
-- **[Prezl](https://prezl.app)**: real-time voice-synced AI teleprompter & rubric coach for live talks
-- **[portwright](https://github.com/Dream-no24/portwright)**: 1-command Linux C/C++ porting & QEMU test verification for QNX 8.0 (`Apache-2.0`)
-- **[skeleton-key-agent](https://skeleton-key-agent.pages.dev/)**: deterministic browser multi-agent workflow for benefits notices (`MIT`)
-- **[Skip Stones](https://www.reddit.com/r/SkipStonesGame)**: daily physics stone-skipping game on Reddit Devvit Web ([repo](https://github.com/Dream-no24/skip-stones))
-- **[Sorbe](https://sorbe.pages.dev)**: on-device AI taste-matching discovery app for jewelry & fashion
-- **[Isletrip](https://github.com/Dream-no24/island-trip-app)**: Korean island travel app in Flutter & Firebase (`2024 KTO President's Award`)
+| Product / OSS | What it does | Link |
+|---|---|---|
+| **Prezl** | Real-time voice-synced AI teleprompter & rubric coach | [prezl.app](https://prezl.app) |
+| **portwright** | 1-command Linux to QNX 8.0 porting + QEMU verification (`Apache-2.0`) | [Dream-no24/portwright](https://github.com/Dream-no24/portwright) |
+| **skeleton-key-agent** | Deterministic browser multi-agent workflow (`MIT`) | [skeleton-key-agent.pages.dev](https://skeleton-key-agent.pages.dev/) |
+| **Skip Stones** | Daily physics stone-skipping game on Reddit Devvit Web | [r/SkipStonesGame](https://www.reddit.com/r/SkipStonesGame) |
+| **Sorbe** | On-device AI taste-matching discovery app | [sorbe.pages.dev](https://sorbe.pages.dev) |
+| **Isletrip** | Korean island travel app (`2024 KTO President's Award`) | [Dream-no24/island-trip-app](https://github.com/Dream-no24/island-trip-app) |
