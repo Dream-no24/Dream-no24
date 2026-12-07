@@ -2,8 +2,6 @@
   <a href="https://prezl.app"><img src="./flow-ocean.svg" width="100%" alt="Kyungjoo Kim"/></a><a href="mailto:kjkim0905@hanyang.ac.kr"><img src="./f_contact.svg" width="26.5%" alt="kjkim0905@hanyang.ac.kr"/></a><a href="https://prezl.app"><img src="./f_prezl.svg" width="9.33%" alt="prezl.app"/></a><a href="https://github.com/Dream-no24?tab=repositories"><img src="./f_scale.svg" width="64.17%" alt="QUIET to BUSY"/></a>
 </p>
 
-**Prezl** · [X (@kyungjoo_dev)](https://x.com/kyungjoo_dev) · **Sorbe** · [portwright](https://github.com/Dream-no24/portwright) · [Skip Stones](https://github.com/Dream-no24/skip-stones) · [skeleton-key-agent](https://github.com/Dream-no24/skeleton-key-agent) · [Traffic_AI](https://github.com/Dream-no24/Traffic_AI)
-
 | Project | What | Link |
 |---|---|---|
 | **Prezl** | Speech-driven presentation teleprompter | [prezl.app](https://prezl.app) |
